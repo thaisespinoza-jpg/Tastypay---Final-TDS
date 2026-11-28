@@ -206,3 +206,39 @@ function abrirDialogo(clave) {
 for (const boton of document.querySelectorAll("[data-dialogo]")) {
   boton.addEventListener("click", () => abrirDialogo(boton.dataset.dialogo));
 }
+// Registro. El navegador valida los campos obligatorios, correo, teléfono y consentimiento. El prototipo muestra el resultado sin enviar datos.
+const formulario = document.querySelector("#formulario-registro");
+const estadoRegistro = document.querySelector("#estado-registro");
+
+function mostrarEstadoRegistro() {
+  if (!estadoRegistro || estadoRegistro.hidden) return;
+  estadoRegistro.textContent = texto(
+    "Datos válidos. Esta demostración no envía el registro.",
+    "Your details are valid. This demo does not submit your registration.",
+  );
+}
+
+formulario?.addEventListener("submit", (evento) => {
+  evento.preventDefault();
+  estadoRegistro.hidden = false;
+  mostrarEstadoRegistro();
+});
+
+formulario?.addEventListener("input", () => {
+  estadoRegistro.hidden = true;
+});
+
+controlTema.addEventListener("click", () => {
+  const siguienteTema = raiz.dataset.tema === "oscuro" ? "claro" : "oscuro";
+  aplicarTema(siguienteTema);
+  guardarPreferencia(claves.tema, siguienteTema);
+});
+
+controlIdioma.addEventListener("click", () => {
+  idioma = idioma === "es" ? "en" : "es";
+  guardarPreferencia(claves.idioma, idioma);
+  aplicarIdioma();
+});
+
+raiz.dataset.tema = leerPreferencia(claves.tema, "claro");
+aplicarIdioma();
