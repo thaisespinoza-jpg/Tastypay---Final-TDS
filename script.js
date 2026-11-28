@@ -160,3 +160,49 @@ function actualizarPuntos(accion) {
 for (const boton of document.querySelectorAll("[data-puntos]")) {
   boton.addEventListener("click", () => actualizarPuntos(boton.dataset.puntos));
 }
+// Ventanas informativas. Coloca aquí los mensajes de acciones del prototipo.
+// Cuando existan URL oficiales de la app o de acceso, Daniela y Thais pueden reemplazar los botones correspondientes en el HTML por enlaces reales.
+const dialogo = document.querySelector("#dialogo");
+const mensajes = {
+  app: [
+    ["Descarga TastyPay", "Download TastyPay"],
+    [
+      "La descarga aún no está disponible en este prototipo.",
+      "Downloads are not yet available in this prototype.",
+    ],
+  ],
+  sesion: [
+    ["Iniciar sesión", "Sign in"],
+    [
+      "El inicio de sesión estará disponible cuando se conecte el sistema de cuentas.",
+      "Sign-in will be available when the account system is connected.",
+    ],
+  ],
+  limite: [
+    ["No se pudieron compartir los puntos", "Points could not be shared"],
+    [
+      "Necesitas al menos 10 puntos y solo puedes compartir 10 por día en esta demostración.",
+      "You need at least 10 points and can share up to 10 per day in this demo.",
+    ],
+  ],
+  estadisticas: [
+    ["Tus estadísticas", "Your stats"],
+    () => [
+      `Tienes ${puntos.saldo} puntos disponibles en este navegador.`,
+      `You have ${puntos.saldo} points available in this browser.`,
+    ],
+  ],
+};
+
+function abrirDialogo(clave) {
+  const [titulo, detalle] = mensajes[clave];
+  dialogo.querySelector("#dialogo-titulo").textContent = texto(...titulo);
+  dialogo.querySelector("#dialogo-texto").textContent = texto(
+    ...(typeof detalle === "function" ? detalle() : detalle),
+  );
+  dialogo.showModal();
+}
+
+for (const boton of document.querySelectorAll("[data-dialogo]")) {
+  boton.addEventListener("click", () => abrirDialogo(boton.dataset.dialogo));
+}
