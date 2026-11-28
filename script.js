@@ -85,3 +85,19 @@ function aplicarIdioma() {
   mostrarMovimientos();
   mostrarEstadoRegistro();
 }
+// Selección de filtros, filtrado de establecimientos por categoría, actualización de los botones seleccionados.
+const filtros = document.querySelectorAll("[data-filtro]");
+const locales = document.querySelectorAll("[data-categoria]");
+
+for (const filtro of filtros) {
+  filtro.addEventListener("click", () => {
+    const categoria = filtro.dataset.filtro;
+    for (const boton of filtros) {
+      boton.setAttribute("aria-pressed", String(boton === filtro));
+    }
+    for (const local of locales) {
+      local.hidden =
+        categoria !== "todos" && local.dataset.categoria !== categoria;
+    }
+  });
+}
