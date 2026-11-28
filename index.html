@@ -315,6 +315,7 @@
       </section>
       <!-- Fin GABRIELA · Añadí la sección Puntos. -->
 
+<<<<<<< HEAD
       <!-- Inicio DANIELA · Ofertas en Inicio-->
       <section class="ofertas ancho dos-columnas">
         <div>
@@ -474,6 +475,142 @@
         <p id="dialogo-texto"></p>
       </dialog>
       <!-- Fin DANIELA · Controles comunes -->
+=======
+      <!-- Inicio GABRIELA · Añadí la sección Registro. -->
+      <section class="registro" id="registro">
+        <div class="ancho dos-columnas">
+          <div>
+            <p class="etiqueta lima" data-en="Own a business?">
+              ¿Eres un establecimiento?
+            </p>
+            <h2>
+              <span data-en="Register your">Registra tu</span><br /><em
+                data-en="business"
+                >negocio</em
+              >
+            </h2>
+            <p
+              data-en="Join the restaurants, cafés and small businesses building customer loyalty with TastyPay. See repeat visits and real-time data."
+            >
+              Únete a la red de restaurantes, cafeterías y emprendimientos que
+              ya fidelizan a sus clientes con TastyPay. Clientes que vuelven,
+              datos en tiempo real.
+            </p>
+            <ul class="ventajas">
+              <li>
+                <span class="icono" aria-hidden="true">📈</span>
+                <div>
+                  <strong data-en="More repeat visits"
+                    >Más visitas recurrentes</strong
+                  >
+                  <p
+                    data-en="Customers return to keep earning points at your business."
+                  >
+                    Los usuarios regresan para seguir acumulando puntos en tu
+                    local.
+                  </p>
+                </div>
+              </li>
+              <li>
+                <span class="icono" aria-hidden="true">📊</span>
+                <div>
+                  <strong data-en="Analytics dashboard"
+                    >Dashboard de analítica</strong
+                  >
+                  <p
+                    data-en="Understand customer behavior with real-time data."
+                  >
+                    Conoce el comportamiento de tus clientes con datos en tiempo
+                    real.
+                  </p>
+                </div>
+              </li>
+              <li>
+                <span class="icono" aria-hidden="true">🎯</span>
+                <div>
+                  <strong data-en="Customer notifications"
+                    >Notificaciones a tus clientes</strong
+                  >
+                  <p data-en="Send bonus point offers directly to app users.">
+                    Lanza ofertas de puntos extra directamente a los usuarios de
+                    la app.
+                  </p>
+                </div>
+              </li>
+            </ul>
+          </div>
+          <form id="formulario-registro" class="formulario">
+            <h3 data-en="Continue as a business">
+              Continuar como establecimiento
+            </h3>
+            <label for="negocio" data-en="Business name"
+              >Nombre del negocio</label
+            >
+            <input
+              id="negocio"
+              name="negocio"
+              autocomplete="organization"
+              placeholder="Ej. Burgerhaus &amp; Café"
+              data-placeholder-en="E.g. Burgerhaus &amp; Café"
+              required
+            />
+            <label for="correo" data-en="Email address"
+              >Correo electrónico</label
+            >
+            <input
+              id="correo"
+              name="correo"
+              type="email"
+              autocomplete="email"
+              placeholder="contacto@minegocio.com"
+              required
+            />
+            <label for="celular" data-en="Mobile number"
+              >Número de celular</label
+            >
+            <input
+              id="celular"
+              name="celular"
+              type="tel"
+              autocomplete="tel"
+              placeholder="+591 12345678"
+              pattern="[+0-9 \(\)\-]{7,20}"
+              required
+            />
+            <label for="tipo" data-en="Business type">Tipo de negocio</label>
+            <select id="tipo" name="tipo" required>
+              <option value="" disabled selected data-en="Select a category">
+                Selecciona una categoría
+              </option>
+              <option value="comida" data-en="Fast food">Comida rápida</option>
+              <option>value="belleza" data-en="Beauty">Belleza</option>
+              <option>value="cafe" data-en="Cafés">Cafeterías</option>
+              <option>
+                value="emprendimiento" data-en="Small businesses">Emprendimiento
+              </option>
+            </select>
+            <div class="formulario-terminos">
+              <input type="checkbox" name="terminos" id="terminos" required />
+              <label
+                for="terminos"
+                data-en="I accept the TastyPay terms and privacy policy."
+                >Acepto los términos y la política de privacidad de
+                TastyPay.</label
+              >
+            </div>
+            <button
+              type="submit"
+              class="boton azul"
+              data-en="Validate Details →"
+            >
+              Validar Datos →
+            </button>
+            <p id="estado-registro" role="status" hidden></p>
+          </form>
+        </div>
+      </section>
+      <!-- Fin GABRIELA · Añadí la sección Registro. -->
+>>>>>>> ae407dd37b2bd51fcd7e7e3ca5c2a7dd7f79ca64
     </main>
     <footer class="pie" id="ayuda"></footer>
   </body>

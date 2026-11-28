@@ -38,6 +38,80 @@
       <!-- Fin THAIS · Añadí el encabezado. -->
     </header>
     <main></main>
-    <footer class="pie" id="ayuda"></footer>
+
+    <!-- Inicio DANIELA · Pie de pagina -->
+    <footer class="pie" id="ayuda">
+      <div class="pie-columnas">
+        <div>
+          <a href="index.html" class="marca"
+            ><img src="imagenes/logo.png" alt="TastyPay" width="91" height="60"
+          /></a>
+          <p
+            data-en="Real rewards for every visit to a participating business."
+          >
+            Recompensas reales por cada<br />experiencia en establecimientos.
+          </p>
+        </div>
+        <nav aria-label="Navegación al pie" data-aria-en="Footer navigation">
+          <h2 data-en="Navigation">Navegación</h2>
+          <a href="index.html" data-en="Home">Inicio</a>
+          <a href="sobre-nosotros.html" data-en="About us">Sobre nosotros</a>
+          <a href="index.html#puntos" data-en="Redeem points"
+            >Canjea tus puntos</a
+          >
+          <a href="promociones.html" data-en="Promotions">Promociones</a>
+          <a href="#ayuda" data-en="Help">Ayuda</a>
+        </nav>
+        <div>
+          <h2 data-en="Contact">Contacto</h2>
+          <a href="tel:+59176543892">+591 76543892</a>
+          <a href="mailto:tastypay@hotmail.com">tastypay@hotmail.com</a>
+        </div>
+        <div>
+          <h2 data-en="Social media">Redes sociales</h2>
+          <img
+            class="redes"
+            src="imagenes/redes.png"
+            alt="Facebook, LinkedIn, Instagram"
+            width="146"
+            height="45"
+          />
+        </div>
+      </div>
+      <div class="pie-final">
+        <span data-en="© 2026 TastyPay. All rights reserved."
+          >© 2026 TastyPay. Todos los derechos reservados.</span
+        >
+        <span data-en="Made with love for food lovers"
+          >Hecho con amor para los amantes de la comida</span
+        >
+      </div>
+    </footer>
+    <!-- Fin DANIELA · Pie de pagina -->
+
+    <!-- Inicio DANIELA · Controles comunes-->
+    <div class="preferencias">
+      <button
+        type="button"
+        id="tema"
+        aria-pressed="false"
+        aria-label="Modo oscuro"
+      >
+        ☾
+      </button>
+      <button type="button" id="idioma" aria-label="Switch to English">
+        EN
+      </button>
+    </div>
+    <dialog id="dialogo" aria-labelledby="dialogo-titulo">
+      <form method="dialog">
+        <button class="cerrar" aria-label="Cerrar" data-aria-en="Close">
+          ×
+        </button>
+      </form>
+      <h2 id="dialogo-titulo"></h2>
+      <p id="dialogo-texto"></p>
+    </dialog>
+    <!-- Fin DANIELA · Controles comunes-->
   </body>
 </html>
