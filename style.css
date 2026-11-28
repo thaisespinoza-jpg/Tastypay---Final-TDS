@@ -1,0 +1,22 @@
+
+/* Inicio THAIS · Portada y pasos.*/
+.portada { display: grid; grid-template-columns: 1fr 1fr; }
+.portada-texto { padding: 24px 32px 70px max(32px, calc((100vw - var(--ancho)) / 2)); }
+.portada h1 { margin: 25px 0 20px; font-size: clamp(42px, 5.2vw, 68px); line-height: 1.24; }
+.portada-texto > p:not(.etiqueta) { max-width: 455px; font-size: clamp(15px, 1.55vw, 18px); }
+.portada-botones { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 29px; }
+.portada-arte { position: relative; display: grid; place-items: center; min-height: clamp(320px, 49vw, 650px); overflow: hidden; border-bottom-left-radius: 15%; background: #293f88; }
+.portada-arte img { width: 86%; height: auto; mask-image: radial-gradient(ellipse 73% 74% at center, black 62%, transparent 100%); }
+.pasos { padding-block: 92px 40px; text-align: center; }
+.pasos h2 { margin: 14px 0 59px; font-size: clamp(34px, 4.2vw, 49px); }
+.pasos-grid, .locales-grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 22px; }
+.paso { padding: 29px 32px 24px; text-align: left; border-radius: 22px; background: var(--lavanda); }
+.paso:nth-child(2) { background: var(--azul); color: white; }
+.paso:nth-child(2) p { color: #d3dbf3; }
+.paso-icono, .paso-numero { display: block; margin-bottom: 9px; color: #9998c3; font-size: 57px; font-weight: 900; line-height: 1; }
+.paso-icono { height: 71px; }
+.paso-icono img { height: 71px; width: auto; }
+.paso:nth-child(2) .paso-numero { color: #aab7da; }
+.paso h3 { margin: 15px 0 8px; font-size: 19px; }
+.paso p { font-size: 13px; }
+/* Fin THAIS · Portada y pasos.*/
