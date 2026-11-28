@@ -101,3 +101,62 @@ for (const filtro of filtros) {
     }
   });
 }
+// Saldo de puntos. historial de movimientos, agregar puntos, compartir puntos, límite diario, guardado de saldo en localstorage. Se puede ajustar el saldo inicial, los movimientos y el límite diario en la constante movimientosIniciales.
+const saldo = document.querySelector("#saldo");
+const historial = document.querySelector("#historial");
+const movimientosIniciales = [
+  ["⊕ Agregaste 30 puntos", "⊕ You added 30 points"],
+  ["⇄ Compartiste 10 puntos", "⇄ You shared 10 points"],
+  ["⊕ Sumaste 30 puntos", "⊕ You earned 30 points"],
+];
+const puntosIniciales = { saldo: 100, historial: [], ultimaVez: "" };
+let puntos = puntosIniciales;
+try {
+  const guardado = JSON.parse(leerPreferencia(claves.puntos, "null"));
+  if (
+    Number.isSafeInteger(guardado?.saldo) &&
+    guardado.saldo >= 0 &&
+    Array.isArray(guardado.historial)
+  ) {
+    puntos = guardado;
+  }
+} catch {
+  // Si el saldo guardado está dañado, el demo vuelve al saldo inicial.
+}
+
+function mostrarMovimientos() {
+  if (!historial) return;
+  saldo.value = puntos.saldo;
+  const recientes = [...puntos.historial, ...movimientosIniciales].slice(0, 5);
+  historial.replaceChildren(
+    ...recientes.map(([es, en]) => {
+      const item = document.createElement("li");
+      item.textContent = texto(es, en);
+      return item;
+    }),
+  );
+}
+
+function actualizarPuntos(accion) {
+  const comparte = accion === "compartir";
+  const hoy = new Date().toDateString();
+  if (comparte && (puntos.ultimaVez === hoy || puntos.saldo < 10)) {
+    abrirDialogo("limite");
+    return;
+  }
+
+  const movimiento = comparte
+    ? ["⇄ Compartiste 10 puntos", "⇄ You shared 10 points"]
+    : ["⊕ Agregaste 30 puntos", "⊕ You added 30 points"];
+  puntos = {
+    saldo: puntos.saldo + (comparte ? -10 : 30),
+    ultimaVez: comparte ? hoy : puntos.ultimaVez,
+    historial: [movimiento, ...puntos.historial].slice(0, 5),
+  };
+  guardarPreferencia(claves.puntos, JSON.stringify(puntos));
+  mostrarMovimientos();
+}
+
+for (const boton of document.querySelectorAll("[data-puntos]")) {
+  boton.addEventListener("click", () => actualizarPuntos(boton.dataset.puntos));
+}
