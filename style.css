@@ -20,3 +20,241 @@
 .paso h3 { margin: 15px 0 8px; font-size: 19px; }
 .paso p { font-size: 13px; }
 /* Fin THAIS · Portada y pasos.*/
+/*inicio de promociones/
+
+/* CONFIGURACIÓN GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #202020;
+    background-color: #ffffff;
+    border: 6px solid #737373;
+}
+
+/* ENCABEZADO */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 6%;
+    border-bottom: 1px solid #eeeeee;
+}
+
+header h1 {
+    color: #293f91;
+    font-size: 28px;
+    font-style: italic;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #354057;
+    font-size: 13px;
+}
+
+nav a:nth-child(4) {
+    color: #8296ff;
+}
+
+header button {
+    padding: 9px 16px;
+    border: 2px solid #3c419a;
+    border-radius: 25px;
+    background-color: white;
+    color: #303b91;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+header button:last-child {
+    background-color: #3d4198;
+    color: white;
+}
+
+/* CONTENIDO PRINCIPAL */
+main {
+    width: 75%;
+    max-width: 755px;
+    margin: 35px auto 52px;
+}
+
+main > h2 {
+    font-size: 18px;
+    margin-bottom: 35px;
+    font-weight: bold;
+}
+
+/* BANNER DE PROMOCIÓN */
+main > section:first-of-type {
+    background-color: #e6ff91;
+    padding: 22px;
+    border-radius: 22px;
+    margin-bottom: 28px;
+    min-height: 130px;
+}
+
+main > section:first-of-type h3 {
+    font-size: 17px;
+    margin-bottom: 7px;
+}
+
+main > section:first-of-type p {
+    color: #58647a;
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+main > section:first-of-type button {
+    background-color: #91aaff;
+    border: 1px solid #111111;
+    border-radius: 15px;
+    padding: 9px 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* TÍTULO DE CAFETERÍAS */
+main > section:nth-of-type(2) > h3 {
+    font-size: 13px;
+    margin-bottom: 17px;
+}
+
+/* TARJETAS DE CAFETERÍAS */
+article {
+    background-color: #f4f4ff;
+    border-radius: 16px;
+    min-height: 88px;
+    margin-bottom: 11px;
+    padding: 20px 25px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+article h4 {
+    font-size: 13px;
+    font-weight: bold;
+}
+
+article p {
+    font-size: 12px;
+    color: #788196;
+}
+
+article p:last-child {
+    color: #373c98;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* PIE DE PÁGINA */
+footer {
+    margin: 0 4.5%;
+    border-top: 1px solid #d9dce5;
+    padding: 48px 8% 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+footer section {
+    flex: 1;
+    min-width: 140px;
+}
+
+footer h2 {
+    color: #293f91;
+    font-size: 24px;
+    font-style: italic;
+    margin-bottom: 25px;
+}
+
+footer h3 {
+    color: #9aa3b7;
+    font-size: 11px;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+}
+
+footer p,
+footer a {
+    color: #59647c;
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+footer a {
+    display: block;
+    text-decoration: none;
+}
+
+footer section:first-child p {
+    color: #9aa3b7;
+    line-height: 1.6;
+}
+
+/* LÍNEA INFERIOR */
+footer hr {
+    width: 100%;
+    border: none;
+    border-top: 1px solid #eceef3;
+    margin-top: 15px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+
+    header {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    main {
+        width: 90%;
+    }
+
+    footer {
+        padding: 30px 5%;
+    }
+
+    footer section {
+        min-width: 40%;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    header {
+        flex-direction: column;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    article {
+        padding: 15px;
+    }
+
+    footer {
+        flex-direction: column;
+    }
+
+}
