@@ -133,6 +133,187 @@
         </div>
       </section>
       <!-- Fin THAIS · Añadí cómo funciona. -->
+
+      <!-- Inicio GABRIELA · Añadí Establecimientos. -->
+      <section class="locales ancho" id="locales">
+        <div class="locales-cabecera">
+          <div>
+            <p class="etiqueta" data-en="Participating businesses">
+              Establecimientos afiliados
+            </p>
+            <h2>
+              <span data-en="Earn points at">Gana puntos en</span>
+              <em data-en="hundreds">cientos</em><br /><span data-en="of places"
+                >de lugares</span
+              >
+            </h2>
+          </div>
+          <div
+            class="filtros"
+            aria-label="Categorías"
+            data-aria-en="Categories"
+          >
+            <button
+              type="button"
+              class="filtro"
+              data-filtro="todos"
+              aria-pressed="true"
+              data-en="All"
+            >
+              Todos
+            </button>
+            <button
+              type="button"
+              class="filtro"
+              data-filtro="comida"
+              aria-pressed="false"
+              data-en="Fast food"
+            >
+              Comida rápida
+            </button>
+            <button
+              type="button"
+              class="filtro"
+              data-filtro="belleza"
+              aria-pressed="false"
+              data-en="Beauty"
+            >
+              Belleza
+            </button>
+            <button
+              type="button"
+              class="filtro"
+              data-filtro="cafe"
+              aria-pressed="false"
+              data-en="Cafés"
+            >
+              Cafeterías
+            </button>
+            <button
+              type="button"
+              class="filtro"
+              data-filtro="emprendimiento"
+              aria-pressed="false"
+              data-en="Small businesses"
+            >
+              Emprendimiento
+            </button>
+          </div>
+        </div>
+        <div class="locales-grid">
+          <article class="local" data-categoria="belleza">
+            <span class="icono" aria-hidden="true">💅</span>
+            <h3>Zagal Lilas</h3>
+            <p data-en="Nail salon">Salón de uñas</p>
+            <span class="etiqueta lima" data-en="→ 30 points">→ 30 puntos</span>
+          </article>
+          <article class="local" data-categoria="comida">
+            <span class="icono" aria-hidden="true">🍗</span>
+            <h3>Tropical Chicken</h3>
+            <p data-en="Fast food">Comida rápida</p>
+            <span class="etiqueta lima" data-en="→ 35 points">→ 35 puntos</span>
+          </article>
+          <article class="local" data-categoria="cafe">
+            <span class="icono" aria-hidden="true">☕</span>
+            <h3>Cocolatte</h3>
+            <p data-en="Café">Cafetería</p>
+            <span class="etiqueta lima" data-en="→ 30 points">→ 30 puntos</span>
+          </article>
+          <article class="local" data-categoria="belleza">
+            <span class="icono" aria-hidden="true">🫧</span>
+            <h3>Jad Salón</h3>
+            <p data-en="Beauty salon">Salón de belleza</p>
+            <span class="etiqueta lima" data-en="→ 40 points">→ 40 puntos</span>
+          </article>
+          <article class="local" data-categoria="emprendimiento">
+            <span class="icono" aria-hidden="true">🌿</span>
+            <h3>El Saó</h3>
+            <p data-en="Small business">Emprendimiento</p>
+            <span class="etiqueta lima" data-en="→ 20 points">→ 20 puntos</span>
+          </article>
+          <article class="local" data-categoria="cafe">
+            <span class="icono" aria-hidden="true">🥤</span>
+            <h3>Brew’d Coffee</h3>
+            <p data-en="Bubble tea shop">Burbuja Shop</p>
+            <span class="etiqueta lima" data-en="→ 10 points">→ 10 puntos</span>
+          </article>
+        </div>
+      </section>
+      <!-- Fin GABRIELA . Añadí Establecimientos -->
+
+      <!-- Inicio GABRIELA · Añadí la sección Puntos. -->
+      <section class="puntos" id="puntos">
+        <div class="ancho dos-columnas">
+          <div>
+            <p class="etiqueta" data-en="Points system">Sistema de puntos</p>
+            <h2>
+              <span data-en="Your points,">Tus puntos,</span><br /><em
+                data-en="your rules"
+                >tus reglas</em
+              >
+            </h2>
+            <p
+              data-en="Earn TastyPoints every visit, share them with friends or redeem them for real rewards."
+            >
+              Gana TastyPoints en cada visita, compártelos con amigos o
+              canjéalos por beneficios reales. Sin complicaciones.
+            </p>
+            <ul class="lista-check">
+              <li data-en="Points added in real time">
+                Puntos acumulados en tiempo real
+              </li>
+              <li data-en="Share up to 10 points per day">
+                Comparte hasta 10 puntos por día
+              </li>
+              <li data-en="Full transaction history">
+                Historial completo de transacciones
+              </li>
+              <li data-en="Simple and instant">Simple y al instante</li>
+            </ul>
+          </div>
+          <div class="panel-puntos">
+            <div class="saldo">
+              <p data-en="View your points">Visualiza tus puntos</p>
+              <img
+                class="saldo-icono"
+                src="imagenes/saldo.jpg"
+                alt=""
+                width="48"
+                height="44"
+              />
+              <output id="saldo" aria-live="polite">100</output>
+              <a href="#movimientos" data-en="View transactions →"
+                >Visualiza transacciones →</a
+              >
+            </div>
+            <div class="acciones-puntos">
+              <button type="button" data-puntos="agregar">
+                <span aria-hidden="true">＋</span
+                ><small data-en="Add Points">Agrega Puntos</small>
+              </button>
+              <button type="button" data-puntos="compartir">
+                <span aria-hidden="true">⇄</span
+                ><small data-en="Share Points">Comparte Puntos</small>
+              </button>
+              <button type="button" data-dialogo="estadisticas">
+                <span aria-hidden="true">▥</span
+                ><small data-en="View Your Stats">Mira tus estadísticas</small>
+              </button>
+            </div>
+            <div class="movimientos" id="movimientos">
+              <h3 data-en="Recent points">Últimos puntos</h3>
+              <ul id="historial">
+                <li data-en="⊕ You added 30 points">⊕ Agregaste 30 puntos</li>
+                <li data-en="⇄ You shared 10 points">
+                  ⇄ Compartiste 10 puntos
+                </li>
+                <li data-en="⊕ You earned 30 points">⊕ Sumaste 30 puntos</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Fin GABRIELA · Añadí la sección Puntos. -->
     </main>
     <footer class="pie" id="ayuda"></footer>
   </body>
