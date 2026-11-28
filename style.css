@@ -342,3 +342,21 @@
   font-weight: 700;
 }
 /* Fin GABRIELA · Establecimientos, panel de puntos y registro. */
+
+/* Inicio GABRIELA · Ilustración del saldo recuperada del prototipo. */
+.saldo {
+  position: relative;
+}
+.saldo-icono {
+  position: absolute;
+  top: 28px;
+  right: 28px;
+  width: 92px;
+  height: auto;
+  mix-blend-mode: multiply;
+}
+.saldo > p,
+.saldo output {
+  padding-right: 103px;
+}
+/* Fin GABRIELA · Ilustración del saldo recuperada del prototipo. */
