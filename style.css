@@ -753,6 +753,22 @@ dialog p {
 }
 /* Fin GABRIELA · Establecimientos, panel de puntos y registro. */
 
+/*Inicio Valeria*/
+.sobre { width: min(980px,calc(100% - 64px)); margin: 0 auto; padding: 94px 0 149px; }
+.sobre h1 { margin-bottom: 52px; font-size: clamp(38px, 5.3vw, 64px); }
+.sobre-intro > p { margin: 24px 0 0 41px; line-height: 1.67; text-align: justify; font-size: 17px; }
+.sobre-tarjetas { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 24px; max-width: 730px; margin: 142px auto 92px; }
+.sobre-tarjetas article { min-height: 305px; padding: 38px 33px; border-radius: 26px; background: var(--lavanda); }
+.sobre-tarjetas article:nth-child(2) { background: var(--azul); }
+.sobre-tarjetas h2 { margin-bottom: 27px; color: #9799c4; font-size: clamp(38px, 5vw, 62px); }
+.sobre-tarjetas p { font-size: 14px; line-height: 1.65; }
+.sobre-tarjetas article:nth-child(2) h2 { color: #c1cce9; }
+.sobre-tarjetas article:nth-child(2) p { color: #dce5ff; }
+.sobre-beneficios .lista-check { margin: 58px 38px 0 34px; font-size: 17px; line-height: 1.62; color: var(--suave); }
+.sobre-beneficios .lista-check li { padding-left: 40px; }
+/* Fin Valeria*/
+
+
 /* Inicio DANIELA · Adaptación compartida para pantallas pequeñas. */
 @media (max-width: 950px) {
   .encabezado {
