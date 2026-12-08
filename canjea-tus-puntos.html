@@ -42,5 +42,40 @@
       </div>
     </header>
     <!-- Fin DANIELA  TP-52. -->
+
+    <!-- Inicio Daniela TP-56. -->
+    <main>
+      <div class="canje-pagina">
+        <h1 class="solo-lectores" data-en="Redeem points">Canjea tus puntos</h1>
+        <section class="canje-panel" aria-labelledby="canje-mensaje">
+          <button type="button" class="canje-agregar" data-puntos="agregar">
+            <span aria-hidden="true">＋</span>
+            <span data-en="Add Points">Agrega Puntos</span>
+          </button>
+          <div class="canje-saldo">
+            <h2 id="canje-mensaje">
+              <button
+                id="canje-sesion"
+                type="button"
+                data-dialogo="sesion"
+                data-en="Sign in to view your points"
+              >
+                Inicia Sesión para visualizar tus puntos
+              </button>
+              <span id="canje-demo" hidden data-en="Your demo points"
+                >Tus puntos de demostración</span
+              >
+            </h2>
+            <output class="canje-total" aria-live="polite">
+              <span aria-hidden="true">★</span>
+              <span id="canje-saldo">000</span>
+              <span data-en="points">puntos</span>
+            </output>
+            <div class="canje-progreso" aria-hidden="true">
+              <span id="canje-barra">· 000</span>
+            </div>
+          </div>
+        </section>
+        <!-- Fin Daniela TP-56. -->
   </body>
 </html>
