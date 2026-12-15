@@ -1057,10 +1057,18 @@ dialog p {
 }
 /* Fin Daniela · TP-72 · Comida rápida y estilos comunes del catálogo */
 
-
-
 /* INICIO Gabriela. TP-74 · Ajustes de Cafeterías */
 .canje-pagina .canje-grupo[aria-labelledby="canje-cafe"] {
- margin-top: 35px;
+  margin-top: 35px;
 }
 /* FIN GABRIELA. TP-74 · Ajustes de Cafeterías */
+
+/* Inicio DANIELA · TP-76 · Ancho y márgenes de Ayuda */
+.ayuda-pagina {
+  box-sizing: border-box;
+  width: calc(100% - 48px);
+  max-width: 1010px;
+  margin-inline: auto;
+  padding: clamp(40px, 5.4vw, 63px) 0 41px;
+}
+/* Fin DANIELA · TP-76 · Ancho y márgenes de Ayuda */
