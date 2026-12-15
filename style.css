@@ -1056,3 +1056,32 @@ dialog p {
   font-weight: 900;
 }
 /* Fin Daniela · TP-72 · Comida rápida y estilos comunes del catálogo */
+/*inicio valeri . TP-69. Sección completa de (ayuda.html)*/
+/* BOTONES DE ACCESIBILIDAD */
+
+.accesibilidad {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px;
+    background: white;
+    border-radius: 50px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+    z-index: 9999;
+}
+
+.accesibilidad button {
+    width: 55px;
+    height: 55px;
+    border: none;
+    border-radius: 50%;
+    background: #f0f1ff;
+    color: #293b83;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+}
+/*fin valeri . TP-69. Sección completa de (ayuda.html)*/
