@@ -1056,3 +1056,11 @@ dialog p {
   font-weight: 900;
 }
 /* Fin Daniela · TP-72 · Comida rápida y estilos comunes del catálogo */
+
+
+
+/* INICIO Gabriela. TP-74 · Ajustes de Cafeterías */
+.canje-pagina .canje-grupo[aria-labelledby="canje-cafe"] {
+ margin-top: 35px;
+}
+/* FIN GABRIELA. TP-74 · Ajustes de Cafeterías */
