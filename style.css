@@ -955,6 +955,19 @@ dialog p {
 }
 /* Fin GABRIELA · Ilustración del saldo recuperada del prototipo. */
 
+/* Inicio Lucia · TP-71 · Ancho y márgenes del contenido */
+main > .canje-pagina {
+  box-sizing: border-box;
+  width: calc(100% - 48px);
+  max-width: 720px;
+  margin-inline: auto;
+  padding: clamp(45px, 6vw, 72px) 0 clamp(85px, 45vw, 535px);
+}
+.canje-grupo[aria-labelledby="canje-comida"] {
+  margin-top: 0;
+}
+/* Fin Lucia · TP-71 · Ancho y márgenes del contenido */
+
 /* Inicio Daniela · TP-72 · Comida rápida y estilos comunes del catálogo */
 .canje-pagina {
   width: min(720px, calc(100% - 32px));
