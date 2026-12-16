@@ -1085,3 +1085,32 @@ main > .canje-pagina {
   padding: clamp(40px, 5.4vw, 63px) 0 41px;
 }
 /* Fin DANIELA · TP-76 · Ancho y márgenes de Ayuda */
+
+/* Inicio DANIELA · TP-77 · Títulos y distribución de las preguntas */
+.ayuda-pagina .faq-bloque + .faq-bloque {
+  margin-top: clamp(45px, 7.5vw, 88px);
+}
+
+.ayuda-pagina .faq-bloque h1,
+.ayuda-pagina .faq-bloque h2,
+.ayuda-pagina .faq-bloque h3 {
+  margin: 0;
+  font-size: 21px;
+  line-height: 1.32;
+}
+
+.ayuda-pagina .faq-lista {
+  display: grid;
+  gap: 17px;
+  width: min(880px, calc(100% - 88px));
+  margin: 42px 0 0 56px;
+}
+
+@media (max-width: 680px) {
+  .ayuda-pagina .faq-lista {
+    width: 100%;
+    margin: 24px 0 0;
+    gap: 12px;
+  }
+}
+/* Fin DANIELA · TP-77 · Títulos y distribución de las preguntas */
