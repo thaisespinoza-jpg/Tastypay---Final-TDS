@@ -1114,3 +1114,59 @@ main > .canje-pagina {
   }
 }
 /* Fin DANIELA · TP-77 · Títulos y distribución de las preguntas */
+
+/* Inicio DANIELA · TP-78 · Diseño de cada pregunta y su flecha */
+.ayuda-pagina .faq-pregunta {
+  border-radius: 17px;
+  background: var(--lavanda, #f4f4ff);
+}
+
+.ayuda-pagina .faq-pregunta summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: clamp(14px, 2vw, 24px);
+  padding: 16px 16px 16px 13px;
+  list-style: none;
+  color: var(--texto, #191a1b);
+  font-size: clamp(18px, 2.4vw, 28px);
+  line-height: 1.18;
+  cursor: pointer;
+}
+
+.ayuda-pagina .faq-pregunta summary::-webkit-details-marker {
+  display: none;
+}
+
+.ayuda-pagina .faq-flecha {
+  position: relative;
+  flex: 0 0 26px;
+  height: 26px;
+  color: #91a7f8;
+}
+
+.ayuda-pagina .faq-flecha::before,
+.ayuda-pagina .faq-flecha::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+}
+
+.ayuda-pagina .faq-flecha::before {
+  top: 0;
+  width: 3px;
+  height: 22px;
+  border-radius: 4px;
+  background: currentColor;
+  transform: translateX(-50%);
+}
+
+.ayuda-pagina .faq-flecha::after {
+  top: 6px;
+  width: 14px;
+  height: 14px;
+  border-right: 3px solid currentColor;
+  border-bottom: 3px solid currentColor;
+  transform: translateX(-50%) rotate(45deg);
+}
+/* Fin DANIELA · TP-78 · Diseño de cada pregunta y su flecha */
