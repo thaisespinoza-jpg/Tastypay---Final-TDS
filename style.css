@@ -1070,6 +1070,171 @@ main > .canje-pagina {
 }
 /* Fin Daniela · TP-72 · Comida rápida y estilos comunes del catálogo */
 
+/* INICIO Valeri · TP-73 · Comida rápida  */
+.canje-grupo[aria-labelledby="canje-comida"] {
+ margin-top: 0;
+}
+
+.canje-subtitulo {
+ display: flex;
+ justify-content: space-between;
+ align-items: baseline;
+ gap: 12px;
+ margin-bottom: 14px;
+}
+
+.canje-subtitulo h2 {
+ margin: 0;
+ font-size: clamp(16px, 1.8vw, 20px);
+}
+
+.canje-subtitulo a {
+ color: var(--morado, #37348c);
+ font-size: clamp(16px, 1.8vw, 20px);
+ text-decoration: underline;
+ text-underline-offset: 3px;
+ white-space: nowrap;
+}
+
+.canje-grid {
+ display: grid;
+ grid-template-columns: repeat(3, minmax(0, 1fr));
+ gap: clamp(10px, 2vw, 16px);
+}
+
+.canje-local {
+ min-width: 0;
+}
+
+.canje-tarjeta {
+ display: block;
+ width: 100%;
+ padding: 0;
+ border: 0;
+ background: transparent;
+ color: inherit;
+ text-align: left;
+ cursor: pointer;
+}
+
+.canje-tarjeta img {
+ display: block;
+ width: 100%;
+ height: auto;
+ aspect-ratio: 195 / 171;
+ object-fit: cover;
+ border-radius: clamp(10px, 1.5vw, 16px);
+}
+
+.canje-tarjeta strong {
+ display: block;
+ margin: 7px 0 5px;
+ font-size: 14px;
+}
+
+.canje-tarjeta:hover strong {
+ text-decoration: underline;
+}
+
+.canje-costo {
+ display: inline-flex;
+ align-items: center;
+ gap: 5px;
+ padding: 3px clamp(6px, 1vw, 11px);
+ border-radius: 30px;
+ background: var(--lima, #e7fc93);
+ color: var(--tinta-lima, #191e10);
+ font-size: 12px;
+ font-weight: 800;
+}
+
+.canje-costo [aria-hidden="true"] {
+ color: #514ab0;
+}
+
+.canje-grupo[aria-labelledby="canje-comida"] {
+ margin-top: 0;
+}
+
+.canje-subtitulo {
+ display: flex;
+ justify-content: space-between;
+ align-items: baseline;
+ gap: 12px;
+ margin-bottom: 14px;
+}
+
+.canje-subtitulo h2 {
+ margin: 0;
+ font-size: clamp(16px, 1.8vw, 20px);
+}
+
+.canje-subtitulo a {
+ color: var(--morado, #37348c);
+ font-size: clamp(16px, 1.8vw, 20px);
+ text-decoration: underline;
+ text-underline-offset: 3px;
+ white-space: nowrap;
+}
+
+.canje-grid {
+ display: grid;
+ grid-template-columns: repeat(3, minmax(0, 1fr));
+ gap: clamp(10px, 2vw, 16px);
+}
+
+.canje-local {
+ min-width: 0;
+}
+
+.canje-tarjeta {
+ display: block;
+ width: 100%;
+ padding: 0;
+ border: 0;
+ background: transparent;
+ color: inherit;
+ text-align: left;
+ cursor: pointer;
+}
+
+.canje-tarjeta img {
+ display: block;
+ width: 100%;
+ height: auto;
+ aspect-ratio: 195 / 171;
+ object-fit: cover;
+ border-radius: clamp(10px, 1.5vw, 16px);
+}
+
+.canje-tarjeta strong {
+ display: block;
+ margin: 7px 0 5px;
+ font-size: 14px;
+}
+
+.canje-tarjeta:hover strong {
+ text-decoration: underline;
+}
+
+.canje-costo {
+ display: inline-flex;
+ align-items: center;
+ gap: 5px;
+ padding: 3px clamp(6px, 1vw, 11px);
+ border-radius: 30px;
+ background: var(--lima, #e7fc93);
+ color: var(--tinta-lima, #191e10);
+ font-size: 12px;
+ font-weight: 800;
+}
+
+
+.canje-costo [aria-hidden="true"] {
+ color: #514ab0;
+}
+/* FIN Valeri. TP-73 · Comida rápida  */
+
 /* INICIO Gabriela. TP-74 · Ajustes de Cafeterías */
 .canje-pagina .canje-grupo[aria-labelledby="canje-cafe"] {
   margin-top: 35px;
