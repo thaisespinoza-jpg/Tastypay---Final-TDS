@@ -386,17 +386,28 @@
     <!-- FIN Valery TP-53.  -->
      <!-- INICIO Valeri TP-61.  -->
       <!-- BOTONES DE ACCESIBILIDAD -->
-<div class="accesibilidad">
-
-    <button class="btn-modo">
-        ☾
-    </button>
-
-    <button class="btn-idioma">
-        EN
-    </button>
-
-</div>
+<div class="preferencias">
+     <button
+       type="button"
+       id="tema"
+       aria-pressed="false"
+       aria-label="Modo oscuro"
+     >
+       ☾
+     </button>
+     <button type="button" id="idioma" aria-label="Switch to English">
+       EN
+     </button>
+   </div>
+   <dialog id="dialogo" aria-labelledby="dialogo-titulo">
+     <form method="dialog">
+       <button class="cerrar" aria-label="Cerrar" data-aria-en="Close">
+         ×
+       </button>
+     </form>
+     <h2 id="dialogo-titulo"></h2>
+     <p id="dialogo-texto"></p>
+   </dialog>
      <!-- FIN Valery TP-61.  -->
   </body>
 </html>
